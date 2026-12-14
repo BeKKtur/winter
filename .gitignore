@@ -1,0 +1,8 @@
+node_modules
+.next
+.env*
+!.env.example
+.local-db
+test-results
+*.tsbuildinfo
+.winter-data
